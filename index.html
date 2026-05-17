@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radiant Coaching Classes | JEE / CET</title>
+
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, sans-serif;
+      background:#f4f6f9;
+      color:#222;
+    }
+
+    header{
+      background:#0b3d91;
+      color:white;
+      padding:15px;
+      text-align:center;
+    }
+
+    header h1{
+      margin:0;
+      font-size:28px;
+    }
+
+    header p{
+      margin:5px 0 0;
+      font-size:14px;
+    }
+
+    nav{
+      background:#062d6b;
+      padding:10px;
+      text-align:center;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:10px;
+      font-weight:bold;
+      font-size:14px;
+    }
+
+    nav a:hover{
+      text-decoration:underline;
+    }
+
+    /* Slider */
+    .slider{
+      position:relative;
+      width:100%;
+      height:260px;
+      overflow:hidden;
+      background:black;
+    }
+
+    .slides{
+      display:flex;
+      width:300%;
+      height:100%;
+      animation: slide 12s infinite;
+    }
+
+    .slide{
+      width:100%;
+      flex-shrink:0;
+      height:260px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      text-align:center;
+      font-size:22px;
+      font-weight:bold;
+      padding:20px;
+      box-sizing:border-box;
+    }
+
+    .slide1{ background:linear-gradient(to right,#0b3d91,#1e88e5); }
+    .slide2{ background:linear-gradient(to right,#2e7d32,#66bb6a); }
+    .slide3{ background:linear-gradient(to right,#c62828,#ef5350); }
+
+    @keyframes slide{
+      0% { transform:translateX(0); }
+      33% { transform:translateX(0); }
+      40% { transform:translateX(-100%); }
+      66% { transform:translateX(-100%); }
+      73% { transform:translateX(-200%); }
+      100% { transform:translateX(-200%); }
+    }
+
+    section{
+      padding:20px;
+      max-width:1100px;
+      margin:auto;
+    }
+
+    .card{
+      background:white;
+      padding:18px;
+      border-radius:12px;
+      box-shadow:0px 2px 6px rgba(0,0,0,0.2);
+      margin-bottom:20px;
+    }
+
+    h2{
+      color:#0b3d91;
+      margin-top:0;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+      gap:15px;
+    }
+
+    .teacher{
+      text-align:center;
+      padding:15px;
+    }
+
+    .teacher img{
+      width:110px;
+      height:110px;
+      border-radius:50%;
+      object-fit:cover;
+      border:3px solid #0b3d91;
+    }
+
+    .teacher h3{
+      margin:10px 0 5px;
+    }
+
+    .btn{
+      display:inline-block;
+      background:#0b3d91;
+      color:white;
+      padding:10px 15px;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:bold;
+      margin-top:10px;
+      margin-right:10px;
+    }
+
+    .btn:hover{
+      background:#062d6b;
+    }
+
+    footer{
+      background:#0b3d91;
+      color:white;
+      text-align:center;
+      padding:15px;
+      margin-top:30px;
+    }
+
+    ul{
+      padding-left:18px;
+    }
+
+    .highlight{
+      background:#e3f2fd;
+      padding:12px;
+      border-radius:10px;
+      margin-top:10px;
+      font-weight:bold;
+    }
+
+    iframe{
+      border-radius:10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Radiant Coaching Classes</h1>
+  <p>JEE Main | JEE Advanced | MHT-CET | Foundation</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#courses">Courses</a>
+  <a href="#facilities">Facilities</a>
+  <a href="#faculty">Faculty</a>
+  <a href="#results">Results</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- Slider -->
+<div class="slider" id="home">
+  <div class="slides">
+    <div class="slide slide1">
+      Best Coaching for JEE & CET <br> Experienced Faculty + Test Series
+    </div>
+    <div class="slide slide2">
+      Daily Practice + Doubt Solving <br> Personal Mentorship for Students
+    </div>
+    <div class="slide slide3">
+      Achieve Your Dream College <br> Join Radiant Coaching Classes Today!
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="card">
+    <h2>About Radiant Coaching Classes</h2>
+    <p>
+      Radiant Coaching Classes provides quality coaching for <b>JEE</b> and <b>MHT-CET</b> students.
+      We focus on concept clarity, numerical practice, regular tests and doubt-solving sessions.
+    </p>
+
+    <div class="highlight">
+      📌 Our Mission: To help every student crack JEE/CET with confidence and best guidance.
+    </div>
+  </div>
+</section>
+
+<section id="courses">
+  <div class="card">
+    <h2>Courses Offered</h2>
+    <ul>
+      <li><b>JEE Main Full Course</b> (11th + 12th + Dropper)</li>
+      <li><b>JEE Advanced Guidance</b></li>
+      <li><b>MHT-CET (PCM)</b></li>
+      <li><b>11th Science (PCM)</b></li>
+      <li><b>12th Science (PCM)</b></li>
+      <li><b>Foundation Course</b> (8th / 9th / 10th)</li>
+      <li><b>Crash Course</b> for CET & JEE</li>
+      <li><b>Test Series + Revision Batches</b></li>
+    </ul>
+  </div>
+</section>
+
+<section id="facilities">
+  <div class="card">
+    <h2>Our Facilities</h2>
+
+    <div class="grid">
+      <div class="card">
+        <h3>📘 Expert Teaching</h3>
+        <p>Experienced teachers for Physics, Chemistry and Mathematics.</p>
+      </div>
+
+      <div class="card">
+        <h3>📝 Weekly Test Series</h3>
+        <p>Regular JEE/CET tests with detailed analysis.</p>
+      </div>
+
+      <div class="card">
+        <h3>❓ Doubt Solving Sessions</h3>
+        <p>Daily doubt sessions for all students.</p>
+      </div>
+
+      <div class="card">
+        <h3>📚 Study Material</h3>
+        <p>Notes, practice sheets, PYQs and exam modules.</p>
+      </div>
+
+      <div class="card">
+        <h3>🎯 Personal Guidance</h3>
+        <p>Mentorship + exam strategy + time management guidance.</p>
+      </div>
+
+      <div class="card">
+        <h3>🏫 Best Classroom Environment</h3>
+        <p>Focused and disciplined classroom learning atmosphere.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faculty">
+  <div class="card">
+    <h2>Our Faculty</h2>
+
+    <div class="grid">
+
+      <div class="card teacher">
+        <img src="imam.jpg" alt="Imam Sir">
+        <h3>Imam Sir</h3>
+        <p><b>Subject:</b> Physics</p>
+        <p><b>Qualification:</b> (Add Later)</p>
+      </div>
+
+      <div class="card teacher">
+        <img src="anju.jpg" alt="Anju Ma'am">
+        <h3>Anju Ma'am</h3>
+        <p><b>Subject:</b> Chemistry</p>
+        <p><b>Qualification:</b> (Add Later)</p>
+      </div>
+
+      <div class="card teacher">
+        <img src="shaibaz.jpg" alt="Shaibaz Sir">
+        <h3>Shaibaz Sir</h3>
+        <p><b>Subject:</b> Mathematics</p>
+        <p><b>Qualification:</b> (Add Later)</p>
+      </div>
+
+    </div>
+
+    <p style="text-align:center; font-weight:bold;">
+      (You can upload photos later and update qualifications anytime.)
+    </p>
+  </div>
+</section>
+
+<!-- RESULTS SECTION -->
+<section id="results">
+  <div class="card">
+    <h2>Results / Toppers</h2>
+    <p>Our students have achieved excellent results in JEE and MHT-CET.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>🏆 Student Name 1</h3>
+        <p><b>Exam:</b> MHT-CET</p>
+        <p><b>Score:</b> 98.50 Percentile</p>
+        <p><b>College:</b> (Add Later)</p>
+      </div>
+
+      <div class="card">
+        <h3>🏆 Student Name 2</h3>
+        <p><b>Exam:</b> JEE Main</p>
+        <p><b>Score:</b> 97 Percentile</p>
+        <p><b>College:</b> (Add Later)</p>
+      </div>
+
+      <div class="card">
+        <h3>🏆 Student Name 3</h3>
+        <p><b>Exam:</b> CET</p>
+        <p><b>Score:</b> 95 Percentile</p>
+        <p><b>College:</b> (Add Later)</p>
+      </div>
+    </div>
+
+    <p style="text-align:center; font-weight:bold;">
+      (You can update topper details anytime.)
+    </p>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact">
+  <div class="card">
+    <h2>Contact Us</h2>
+    <p><b>📍 Address:</b> Chandrapur, Maharashtra (Add full address later)</p>
+    <p><b>📞 Contact Number:</b> +91 XXXXXXXXXX (Add later)</p>
+    <p><b>📧 Email:</b> radiantcoaching@gmail.com</p>
+
+    <a class="btn" href="https://wa.me/91XXXXXXXXXX" target="_blank">
+      WhatsApp Contact
+    </a>
+
+    <a class="btn" href="https://whatsapp.com/channel/0029Va4ueyO5PO16NbHuEw0p" target="_blank">
+      WhatsApp Channel
+    </a>
+
+    <h3 style="margin-top:20px; color:#0b3d91;">📌 Google Map Location</h3>
+
+    <!-- GOOGLE MAP EMBED -->
+    <iframe 
+      src="https://www.google.com/maps?q=Radiant+Coaching+Classes+Chandrapur&output=embed"
+      width="100%" 
+      height="300" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy">
+    </iframe>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Radiant Coaching Classes | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
